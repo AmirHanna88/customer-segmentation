@@ -1,0 +1,92 @@
+{
+  "source_path": "/home/sandbox/work/customer-segmentation/data/raw/online_retail.csv",
+  "rows_raw": 541909,
+  "rows_clean": 397884,
+  "customers": 4338,
+  "dropped_missing_customer_id": 135080,
+  "dropped_returns_or_zero_price": 8945,
+  "snapshot_date": "2011-12-10",
+  "chosen_k": 3,
+  "selection_rule": "highest silhouette score over k = 2..10",
+  "silhouette_at_k": 0.4156459171082181,
+  "k_search": [
+    {
+      "k": 2,
+      "inertia": 6872.757289334325,
+      "silhouette": 0.4063902704221693
+    },
+    {
+      "k": 3,
+      "inertia": 4298.6447890053405,
+      "silhouette": 0.4156459171082181
+    },
+    {
+      "k": 4,
+      "inertia": 3242.0549490594603,
+      "silhouette": 0.380496895821998
+    },
+    {
+      "k": 5,
+      "inertia": 2760.9278739681804,
+      "silhouette": 0.34333088434805936
+    },
+    {
+      "k": 6,
+      "inertia": 2397.2234985682076,
+      "silhouette": 0.33066512722006436
+    },
+    {
+      "k": 7,
+      "inertia": 2166.671613221553,
+      "silhouette": 0.29983356620433044
+    },
+    {
+      "k": 8,
+      "inertia": 1960.5048840811314,
+      "silhouette": 0.3005097272284806
+    },
+    {
+      "k": 9,
+      "inertia": 1818.8970226451902,
+      "silhouette": 0.28126227614124805
+    },
+    {
+      "k": 10,
+      "inertia": 1687.8559575769038,
+      "silhouette": 0.2824504762029832
+    }
+  ],
+  "pca_explained_variance": [
+    0.7209069276371444,
+    0.21557873484594006
+  ],
+  "segments": [
+    {
+      "segment": "Champions",
+      "customers": 1323,
+      "customer_share": 0.305,
+      "avg_recency": 30.101,
+      "avg_frequency": 9.83,
+      "avg_monetary": 5494.341,
+      "revenue_share": 0.816
+    },
+    {
+      "segment": "New / low value",
+      "customers": 2036,
+      "customer_share": 0.469,
+      "avg_recency": 54.857,
+      "avg_frequency": 2.046,
+      "avg_monetary": 615.236,
+      "revenue_share": 0.141
+    },
+    {
+      "segment": "At risk",
+      "customers": 979,
+      "customer_share": 0.226,
+      "avg_recency": 255.272,
+      "avg_frequency": 1.39,
+      "avg_monetary": 398.135,
+      "revenue_share": 0.044
+    }
+  ]
+}

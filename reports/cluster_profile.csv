@@ -1,0 +1,4 @@
+Cluster,customers,avg_recency,avg_frequency,avg_monetary,revenue,revenue_share,customer_share,segment
+1,1323,30.101,9.83,5494.341,7269013.35,0.816,0.305,Champions
+0,2036,54.857,2.046,615.236,1252620.463,0.141,0.469,New / low value
+2,979,255.272,1.39,398.135,389774.091,0.044,0.226,At risk
